@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operators and Conditions Problem Solving in JS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="box-container">
+
+            <!-- Positive or Negative Checker -->
+            <div class="box">
+                <h2>Positive or Negative Checker</h2>
+
+                <input type="number" id="posNegNum" placeholder="Enter a number">
+
+                <button onclick="checkPositiveNegative()">Check</button>
+
+                <h3>Result: <span id="posNegResult">-</span></h3>
+            </div>
+
+            <!-- Even or Odd Checker -->
+            <div class="box">
+                <h2>Even or Odd Checker</h2>
+
+                <input type="number" id="evenOddNum" placeholder="Enter a number">
+
+                <button onclick="checkEvenOddNumber()">Check</button>
+
+                <h3>Result: <span id="evenOddResult">-</span></h3>
+            </div>
+
+            <!-- Compare Two Numbers -->
+            <div class="box">
+                <h2>Compare Two Numbers</h2>
+
+                <input type="number" id="compareNum1" placeholder="Enter first number">
+                <input type="number" id="compareNum2" placeholder="Enter second number">
+
+                <button onclick="compareNumbers()">Compare</button>
+
+                <h3>Result: <span id="compareResult">-</span></h3>
+            </div>
+
+            <!-- Check Equality using == -->
+            <div class="box">
+                <h2>Check Equality using ==</h2>
+
+                <input type="text" id="eqVal1" placeholder="Enter first value">
+                <input type="text" id="eqVal2" placeholder="Enter second value">
+
+                <button onclick="checkEqualLoose()">Check</button>
+
+                <h3>Result: <span id="eqResult">-</span></h3>
+            </div>
+
+            <!-- Check Equality using === -->
+            <div class="box">
+                <h2>Check Equality using ===</h2>
+
+                <input type="text" id="strictVal1" placeholder="Enter first value">
+                <input type="text" id="strictVal2" placeholder="Enter second value">
+
+                <button onclick="checkEqualStrict()">Check</button>
+
+                <h3>Result: <span id="strictResult">-</span></h3>
+            </div>
+
+            <!-- Divisible by 5 Checker -->
+            <div class="box">
+                <h2>Divisible by 5 Checker</h2>
+
+                <input type="number" id="div5Num" placeholder="Enter a number">
+
+                <button onclick="checkDivisibleByFive()">Check</button>
+
+                <h3>Result: <span id="div5Result">-</span></h3>
+            </div>
+
+            <!-- Divisible by 3 and 5 Checker -->
+            <div class="box">
+                <h2>Divisible by 3 and 5</h2>
+
+                <input type="number" id="div35Num" placeholder="Enter a number">
+
+                <button onclick="checkDivisibleByThreeAndFive()">Check</button>
+
+                <h3>Result: <span id="div35Result">-</span></h3>
+            </div>
+
+            <!-- Largest of Three Numbers -->
+            <div class="box">
+                <h2>Largest of Three Numbers</h2>
+
+                <input type="number" id="largeNum1" placeholder="Enter first number">
+                <input type="number" id="largeNum2" placeholder="Enter second number">
+                <input type="number" id="largeNum3" placeholder="Enter third number">
+
+                <button onclick="findLargest()">Find Largest</button>
+
+                <h3>Result: <span id="largestResult">-</span></h3>
+            </div>
+
+            <!-- Leap Year Checker -->
+            <div class="box">
+                <h2>Leap Year Checker</h2>
+
+                <input type="number" id="leapYearInput" placeholder="Enter a year">
+
+                <button onclick="checkLeapYear()">Check</button>
+
+                <h3>Result: <span id="leapYearResult">-</span></h3>
+            </div>
+
+            <!-- Check Number Range -->
+            <div class="box">
+                <h2>Check Number Range (10–50)</h2>
+
+                <input type="number" id="rangeNum" placeholder="Enter a number">
+
+                <button onclick="checkRange()">Check</button>
+
+                <h3>Result: <span id="rangeResult">-</span></h3>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
